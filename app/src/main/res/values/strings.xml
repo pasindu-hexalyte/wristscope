@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WristScope</string>
+    <string name="tile_description">Last results and shortcuts to each instrument</string>
+</resources>
