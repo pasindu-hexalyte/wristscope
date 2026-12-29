@@ -83,3 +83,7 @@ A session saved as CSV or JSON goes to `Download/WristScope` on the watch. Copy 
 - [docs/MEASUREMENTS.md](docs/MEASUREMENTS.md): how each number is calculated and what limits it
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): code layout, session lifecycle, background rules
 - [docs/DEVICE_TESTS.md](docs/DEVICE_TESTS.md): checks to run on a real watch before release
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE).
